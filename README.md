@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.gif" alt="Banner" width="600" />
+  <img src="banner.gif" alt="Banner" width="100%" />
 </p>
 
 ### Hey, I'm Lupperce 👋
