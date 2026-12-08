@@ -12,4 +12,4 @@ Building at the intersection of **Blockchain**, **Digital Publishing**, and **Mu
 
 ### 🛠️ Stack
 
-![Stack](stack.png)
+![Stack](https://raw.githubusercontent.com/lupperce/lupperce/main/stack.png?v=2)
